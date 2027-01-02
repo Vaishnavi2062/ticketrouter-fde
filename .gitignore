@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Generated logs
+*.log
+backend.log
+
+# SQLite database
+data/*.db
+
+# MLflow generated files
+mlruns/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
