@@ -1,0 +1,178 @@
+[
+  {
+    "experiment_name": "ticket-router-fde",
+    "runs": [
+      {
+        "run_id": "aa1bf1878d714856a205dc0b3551510e",
+        "status": "FINISHED",
+        "start_time": 1798878078817,
+        "end_time": 1798878089802,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "params": {
+          "algorithm": "LogisticRegression",
+          "vectorizer": "TF-IDF",
+          "max_features": "5000",
+          "ngram_range": "1,2",
+          "regularization_C": "1.0",
+          "training_records": "480",
+          "testing_records": "120"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "src/train.py",
+          "mlflow.source.type": "LOCAL",
+          "mlflow.source.git.commit": "48efbaed0efa730800ba580c568bd5f945e8687b",
+          "mlflow.source.git.branch": "main",
+          "mlflow.source.git.repoURL": "https://github.com/scott2srikanth1/ticketrouter-fde.git",
+          "mlflow.runName": "tfidf-logistic-regression",
+          "mlflow.runColor": "#1f272d"
+        }
+      },
+      {
+        "run_id": "cfa0a2a1fb1b4b42b126474854f12a73",
+        "status": "FINISHED",
+        "start_time": 1798872613412,
+        "end_time": 1798872621826,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "params": {
+          "algorithm": "LogisticRegression",
+          "max_features": "5000",
+          "ngram_min": "1",
+          "ngram_max": "2",
+          "regularization_C": "1.0",
+          "max_iter": "1000"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "src/train.py",
+          "mlflow.source.type": "LOCAL",
+          "mlflow.source.git.commit": "e16ddc642fa379bf3592636e5b273f1ea21731c3",
+          "mlflow.source.git.branch": "main",
+          "mlflow.source.git.repoURL": "https://github.com/scott2srikanth1/ticketrouter-fde.git",
+          "mlflow.runName": "tfidf-logistic-regression"
+        }
+      },
+      {
+        "run_id": "aaef3f6989164f8993d36f4851ade5e1",
+        "status": "FINISHED",
+        "start_time": 1798872266462,
+        "end_time": 1798872276629,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "params": {
+          "algorithm": "LogisticRegression",
+          "vectorizer": "TF-IDF",
+          "max_features": "5000",
+          "ngram_range": "1,2",
+          "regularization_C": "1.0",
+          "training_records": "480",
+          "testing_records": "120"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "src/train.py",
+          "mlflow.source.type": "LOCAL",
+          "mlflow.source.git.commit": "e16ddc642fa379bf3592636e5b273f1ea21731c3",
+          "mlflow.source.git.branch": "main",
+          "mlflow.source.git.repoURL": "https://github.com/scott2srikanth1/ticketrouter-fde.git",
+          "mlflow.runName": "tfidf-logistic-regression"
+        }
+      },
+      {
+        "run_id": "e1ae430594054a2eb451976e1ecc0d47",
+        "status": "FINISHED",
+        "start_time": 1798872146787,
+        "end_time": 1798872157938,
+        "metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "params": {
+          "algorithm": "LogisticRegression",
+          "vectorizer": "TF-IDF",
+          "max_features": "5000",
+          "ngram_range": "1,2",
+          "regularization_C": "1.0",
+          "training_records": "480",
+          "testing_records": "120"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "src/train.py",
+          "mlflow.source.type": "LOCAL",
+          "mlflow.source.git.commit": "e16ddc642fa379bf3592636e5b273f1ea21731c3",
+          "mlflow.source.git.branch": "main",
+          "mlflow.source.git.repoURL": "https://github.com/scott2srikanth1/ticketrouter-fde.git",
+          "mlflow.runName": "tfidf-logistic-regression"
+        }
+      }
+    ]
+  },
+  {
+    "experiment_name": "ticket-router",
+    "runs": [
+      {
+        "run_id": "278cdadbd67042ef83e8711f4ef2aa6d",
+        "status": "FINISHED",
+        "start_time": 1798877941464,
+        "end_time": 1798877941654,
+        "metrics": {
+          "accuracy": 0.95,
+          "macro_f1": 0.92
+        },
+        "params": {
+          "model": "fasttext",
+          "environment": "google-colab"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "fileId=16SsG-Ijopm9DDis3QMv0ijJfhmc-bt9G",
+          "mlflow.source.type": "NOTEBOOK",
+          "mlflow.runName": "environment-test",
+          "purpose": "setup-validation"
+        }
+      },
+      {
+        "run_id": "e8631b3af1d34acc80391640f45a6fd9",
+        "status": "FINISHED",
+        "start_time": 1798870305239,
+        "end_time": 1798870305326,
+        "metrics": {
+          "accuracy": 0.95,
+          "macro_f1": 0.92
+        },
+        "params": {
+          "model": "fasttext",
+          "environment": "google-colab"
+        },
+        "tags": {
+          "mlflow.user": "root",
+          "mlflow.source.name": "fileId=16SsG-Ijopm9DDis3QMv0ijJfhmc-bt9G",
+          "mlflow.source.type": "NOTEBOOK",
+          "mlflow.runName": "environment-test",
+          "purpose": "setup-validation"
+        }
+      }
+    ]
+  },
+  {
+    "experiment_name": "Default",
+    "runs": []
+  }
+]
